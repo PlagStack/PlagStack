@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋
+# Привет, я PlagStack! 👋
 
-<!--
-**PlagStack/PlagStack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Обо мне
+Я 14-летний разработчик из Нижневартовска. Сейчас я учусь в 8 классе и активно осваиваю путь в IT. Моя цель — стать крутым Fullstack-инженером к 18 годам.
 
-Here are some ideas to get you started:
+- 🛠 Сейчас я изучаю: **TypeScript**, **Node.js** и **SQL**.
+- 🚀 Работаю над: Своими Telegram-ботами и проектами на JS.
+- 🎯 Цель на 2026: Перейти полностью на TS и запустить 3 стабильных проекта.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Мой стек технологий
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+### 📈 Моя статистика на GitHub
+![PlagStack's GitHub stats](https://github-readme-stats.vercel.app/api?username=PlagStack&show_icons=true&theme=radical)
+
+---
+📫 **Как со мной связаться:** @Wrxslav | tg
