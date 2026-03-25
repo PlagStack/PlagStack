@@ -19,4 +19,4 @@
 ![PlagStack's GitHub stats](https://github-readme-stats.vercel.app/api?username=PlagStack&show_icons=true&theme=radical)
 
 ---
-📫 **Как со мной связаться:** @Wrxslav | tg
+📫 **Как со мной связаться:** @Jacvv| tg
